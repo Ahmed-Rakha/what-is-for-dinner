@@ -1,0 +1,296 @@
+/* Global styles */
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+nav {
+  box-shadow: 0px 0px 10px 10px rgba(0, 0, 0, 0.1);
+}
+.logo-container .logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-red-500);
+}
+.logo-container .logo i {
+  font-size: 1.5rem;
+}
+nav .navbar-nav i {
+  font-size: 1.3rem;
+}
+
+.navbar-toggler {
+  --bs-border-width: 0px;
+  --bs-navbar-toggler-border-color: transparent;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-toggler:hover .navbar-toggler-icon {
+  --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23d97706' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar-nav .nav-item i:hover {
+  color: var(--color-amber-600);
+}
+
+.main-right-side-icons-container span {
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-orange-100);
+  color: var(--color-orange-600);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.main-right-side-icons-container span:hover {
+  background-color: var(--color-orange-200);
+}
+.main-extended-preparation-time {
+  border-left: 5px solid var(--color-red-500);
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  padding: 10px;
+}
+.main-extended-preparation-time > span > i {
+  color: var(--color-red-500);
+  font-size: 1.5rem;
+}
+
+.custom-badge {
+  border-radius: 10px;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+main {
+  background-color: var(--color-yellow-50);
+  height: 100vh;
+}
+
+main .container {
+  height: 82vh;
+}
+main .container .row,
+main .container .row > div,
+main .container .row > .col-4 .inner {
+  height: 100%;
+}
+main .container .row > .col-8 {
+  height: 100%;
+  overflow-y: scroll;
+  /* border: 1px solid red; */
+}
+main .main-bg-img .inner {
+  height: 100%;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  border: 1px solid rgb(224, 222, 222);
+  overflow: hidden;
+}
+
+main .main-content-container {
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  background-color: #fff;
+  padding: 40px;
+}
+.tabs-main-content-container {
+  height: 420px;
+  margin-top: 20px;
+  /* padding: 20px; */
+  border-radius: 20px;
+  background-color: #fef9ec;
+  overflow-y: scroll;
+}
+main .reviews-badge {
+  top: 20px;
+  left: 10px;
+  background-color: #fff;
+  color: #0000;
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .recipe-info-container {
+  width: 85%;
+  margin: 0 auto;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  background-color: #fff;
+  color: #0000;
+  padding: 20px 5px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 10px;
+}
+
+main .recipe-info-container i {
+  font-size: 1.3rem;
+}
+
+.main-content-ingredients-container > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.main-content-ingredients-container > div > span:nth-child(1) {
+  width: 25px;
+  height: 25px;
+  background-color: var(--color-orange-600);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.main-content-instructions-container > div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.main-content-instructions-container > div > span:nth-child(1) {
+  width: 50px;
+  height: 50px;
+  background-color: var(--color-orange-600);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.nutrition-icon-container > span:nth-child(1) {
+  width: 40px;
+  height: 40px;
+  background-color: var(--color-orange-600);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.main-content-nutrition-container .main-content-nutrition-icon-container {
+  width: 40px;
+  height: 40px;
+  border-radius: 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  color: var(--color-orange-600);
+  background-color: var(--color-orange-100);
+}
+.main-content-tabs-container > p {
+  padding: 0.5rem;
+  cursor: pointer;
+}
+.main-content-tabs-container
+  > p:not(.main-content-tabs-container > p:nth-child(1)):hover {
+  color: #000;
+}
+
+.main-content-tabs-container > p.active {
+  color: var(--color-orange-600);
+  border-bottom: 3px solid var(--color-orange-600);
+}
+
+.main-content-tabs-container
+  > p.active:not(.main-content-tabs-container > p:nth-child(1)):hover {
+  color: #000;
+  /* border-bottom: 3px solid #000; */
+}
+.main-content-tips-container > div {
+  border-left: 4px solid var(--color-orange-600);
+  border-radius: 20px;
+}
+.main-content-tips-container span:nth-child(1) {
+  width: 20px;
+  height: 20px;
+  border-radius: 50px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background-color: var(--color-orange-600);
+  font-size: 0.7rem;
+  margin-right: 0.5rem;
+}
+
+.main-content-nutrition-icon-container.icon-1 {
+  background-color: var(--color-orange-100);
+  color: var(--color-red-500);
+}
+.main-content-nutrition-icon-container.icon-2 {
+  background-color: var(--color-indigo-100);
+  color: var(--color-indigo-600);
+}
+.main-content-nutrition-icon-container.icon-3 {
+  background-color: var(--color-yellow-100);
+  color: var(--color-amber-400);
+}
+.main-content-nutrition-icon-container.icon-4 {
+  background-color: var(--color-red-100);
+  color: var(--color-red-800);
+}
+.main-content-nutrition-icon-container.icon-5 {
+  background-color: var(--color-green-100);
+  color: var(--color-green-700);
+}
+.main-content-nutrition-icon-container.icon-6 {
+  background-color: var(--color-pink-100);
+  color: var(--color-pink-600);
+}
+
+.btn-primary {
+  background: linear-gradient(
+    to right,
+    var(--color-red-800),
+    var(--color-red-500)
+  );
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  transition: transform 0.3s ease-in-out;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(
+    to right,
+    var(--color-red-500),
+    var(--color-red-800)
+  );
+  transform: scale(1.1);
+}

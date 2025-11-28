@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Variables -->
+    <link rel="stylesheet" href="./css/variables.css" />
+    <!-- Custom classes -->
+    <link rel="stylesheet" href="./css/custom.classes.css" />
+    <!-- FS Style -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- BS Style -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- Main style -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <!-- Media Query -->
+    <link rel="stylesheet" href="./css/media.query.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary py-3">
+      <div class="container">
+        <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+        <div class="logo-container d-flex align-items-center gap-3">
+          <span class="logo">
+            <i class="fa-solid fa-utensils text-white"></i>
+          </span>
+          <div>
+            <h3 class="mb-0 text-md-dark">What's For Dinner</h3>
+            <p class="mb-0 small-p color-gray-500">
+              Your daily meal inspiration
+            </p>
+          </div>
+        </div>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul
+            class="navbar-nav ms-lg-auto mb-2 mb-lg-0 d-flex align-items-start align-items-lg-center gap-2 mt-4 mt-lg-0"
+          >
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">
+                <i class="fa-solid fa-bookmark"></i>
+                <span class="text-capitalize d-inline-block d-lg-none"
+                  >saved recipes</span
+                >
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <span class="text-capitalize d-inline-block d-lg-none"
+                  >recent</span
+                >
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">
+                <i class="fa-solid fa-gear"></i>
+                <span class="text-capitalize d-inline-block d-lg-none"
+                  >settings</span
+                >
+              </a>
+            </li>
+            <li class="nav-item d-flex align-items-center gap-2">
+              <div><img src="./assets/images/avatar-4.jpg" alt="avatar" /></div>
+              <span class="text-capitalize d-inline-block d-lg-none"
+                >profile</span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main class="py-5">
+      <div class="container">
+        <div class="row g-0">
+          <div class="col-12 col-lg-4 main-bg-img">
+            <div class="inner position-relative">
+              <img
+                id="recipe-image"
+                src="	https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=800&auto=format&fit=crop"
+                alt=""
+              />
+              <div
+                class="reviews-badge position-absolute p-2"
+                id="rating-container"
+              ></div>
+              <div
+                class="recipe-info-container position-absolute"
+                id="recipe-meta"
+              ></div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-8 main-content-container">
+            <div id="recipe-summary"></div>
+            <div
+              class="main-content-tabs-container border-bottom mt-5 d-flex justify-content-around"
+            >
+              <p
+                class="large-p color-gray-600 active"
+                data-target="ingredients"
+              >
+                <span><i class="fa-solid fa-list-check"></i></span>
+                <span>Ingredients</span>
+              </p>
+              <p class="large-p color-gray-600" data-target="instructions">
+                <span><i class="fa-solid fa-book-open"></i></span>
+                <span>Instructions</span>
+              </p>
+              <p class="large-p color-gray-600" data-target="nutrition">
+                <span><i class="fa-solid fa-chart-pie"></i></span>
+                <span>Nutrition</span>
+              </p>
+              <p class="large-p color-gray-600" data-target="tips">
+                <span><i class="fa-solid fa-lightbulb"></i></span>
+                <span>Chefs' Tips</span>
+              </p>
+            </div>
+            <div class="tabs-main-content-container">
+              <div class="" id="selected-tab-main-content">
+                <!-- Instructions Component -->
+                <!-- <div class="main-content-instructions-container">
+                  <div class="">
+                    <span>1</span>
+                    <span>400g spaghetti pasta </span>
+                  </div>
+                  <div>
+                    <span>1</span>
+                    <span>400g spaghetti pasta </span>
+                  </div>
+                </div> -->
+
+                <!-- Nutrition Component -->
+                <!-- <div class="main-content-nutrition-container">
+                  <div class="row row-cols-2 gx-3">
+                    <div class="col">
+                      <div
+                        class="inner d-flex justify-content-between align-items-center p-4 rounded-4 bg-gray-50"
+                      >
+                        <div>
+                          <span
+                            class="main-content-nutrition-icon-container me-2"
+                            ><i class="fa-solid fa-weight-hanging"></i
+                          ></span>
+                          <span class="color-gray-700 fw-medium">Calories</span>
+                        </div>
+                        <p class="mb-0 fw-bold fs-5">520 kcal</p>
+                      </div>
+                    </div>
+                  </div>
+                </div> -->
+              </div>
+            </div>
+            <button class="btn btn-primary mt-5" onclick="handleNextRecipe()">
+              <span><i class="fa-solid fa-arrow-rotate-right"></i></span>
+              <span>Try another recipe</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="./js/index.js"></script>
+  </body>
+</html>
